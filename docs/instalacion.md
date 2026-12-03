@@ -39,8 +39,8 @@ Adentro hay dos carpetas: `backend` (la API) y `frontend` (la aplicación web), 
 Si en vez del zip se usa el repositorio de GitHub:
 
 ```bash
-git clone https://github.com/LopezVillaFrancisco/TPO-API-Dorrego-LopezVilla.git
-cd TPO-API-Dorrego-LopezVilla
+git clone https://github.com/tinodorrego/TPO-RESTAURANTE-Dorrego-LopezVilla.git
+cd TPO-RESTAURANTE-Dorrego-LopezVilla
 ```
 
 ## 3. Crear la base de datos
